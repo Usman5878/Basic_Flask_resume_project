@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muhammad Usman — Resume</title>
+  <style>
+    :root{
+      --accent:#2563eb;
+      --muted:#6b7280;
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --glass: rgba(37,99,235,0.06);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg),#f1f5f9);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px;
+      display:flex;
+      justify-content:center;
+      font-size:15px;
+      line-height:1.45;
+    }
+
+    .resume {
+      width:900px;
+      max-width:100%;
+      background:var(--card);
+      border-radius:12px;
+      box-shadow:0 8px 30px rgba(15,23,42,0.08);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns:320px 1fr;
+    }
+
+    /* Sidebar */
+    .side{
+      background:linear-gradient(180deg, rgba(37,99,235,0.06), rgba(37,99,235,0.03));
+      padding:28px;
+      min-height:100%;
+    }
+    .photo{
+      width:100%;
+      height:120px;
+      border-radius:8px;
+      background:linear-gradient(135deg,var(--accent),#06b6d4);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#fff;
+      font-weight:700;
+      letter-spacing:1px;
+      font-size:22px;
+      margin-bottom:18px;
+    }
+    h1{
+      margin:0 0 6px 0;
+      font-size:20px;
+      letter-spacing:0.2px;
+    }
+    .title{
+      color:var(--muted);
+      font-size:13px;
+      margin-bottom:14px;
+    }
+    .contact, .skills, .languages{
+      background:rgba(255,255,255,0.00);
+      padding:10px 0;
+    }
+    .contact a{ color:var(--accent); text-decoration:none; }
+    .contact-item{ display:flex; align-items:center; gap:10px; color:var(--muted); font-size:14px; margin:8px 0; }
+    .label{ font-weight:600; color:#111827; font-size:13px; margin:10px 0 6px; }
+
+    .chip{
+      display:inline-block;
+      margin:4px 6px 6px 0;
+      padding:6px 8px;
+      border-radius:999px;
+      font-size:13px;
+      color:#0f172a;
+      background:var(--glass);
+    }
+
+    /* Main */
+    .main{
+      padding:28px 28px 32px 28px;
+    }
+    .section{
+      margin-bottom:18px;
+    }
+    .section h2{
+      margin:0 0 8px 0;
+      font-size:15px;
+      color:#0f172a;
+      letter-spacing:0.2px;
+    }
+    .summary{
+      color:var(--muted);
+      font-size:14px;
+      white-space:pre-wrap;
+    }
+
+    .job{
+      margin-bottom:12px;
+    }
+    .job .meta{
+      display:flex;
+      justify-content:space-between;
+      gap:10px;
+      align-items:center;
+    }
+    .company{
+      font-weight:600;
+      font-size:14px;
+      color:#0f172a;
+    }
+    .period{ font-size:13px; color:var(--muted); }
+
+    .projects ul, .education ul { margin:8px 0 0 18px; color:var(--muted); }
+    .skills-list{ display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+
+    footer{
+      margin-top:20px;
+      color:var(--muted);
+      font-size:13px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    /* Responsive */
+    @media (max-width:800px){
+      .resume{ grid-template-columns:1fr; }
+      .side{ order:2; display:flex; gap:12px; padding:18px; }
+      .main{ order:1; padding:18px; }
+    }
+
+  </style>
+</head>
+<body>
+    
+  <article class="resume" role="article" aria-label="Muhammad Usman Resume">
+    <aside class="side" aria-label="contact and skills">
+    
+      <div class="photo" >
+        <H1>M.Usman</H1>
+      </div>
+      <h1>Muhammad Usman</h1>
+      <div class="title">BS Computer Science — Machine Learning & Data Analysis</div>
+
+      <div class="contact">
+        <div class="label">Contact</div>
+        <div class="contact-item"><strong>Phone:</strong>&nbsp;<span>03164352157</span></div>
+        <div class="contact-item"><strong>Email:</strong>&nbsp;<a href="mailto:usman.aslam5478@gmail.com">usman.aslam5478@gmail.com</a></div>
+        <div class="contact-item"><strong>GitHub:</strong>&nbsp;<a href="https://github.com/Usman5878" target="_blank" rel="noopener">github.com/Usman5878</a></div>
+      </div>
+
+      <div class="skills">
+        <div class="label">Technical Skills</div>
+        <div class="skills-list">
+          <span class="chip">Python</span>
+          <span class="chip">NumPy</span>
+          <span class="chip">Pandas</span>
+           <span class="chip">Machine Learning</span>
+          <span class="chip">scikit-learn</span>
+          <span class="chip">SQL / MySQL</span>
+          <span class="chip">Power BI</span>
+          <span class="chip">Django (Basic)</span>
+          <span class="chip">Web Scraping</span>
+          <span class="chip">HTML & CSS</span>
+          <span class="chip">Git (Basic)</span>
+        </div>
+      </div>
+
+      <div class="languages" style="margin-top:12px;">
+        <div class="label">Languages & Soft Skills</div>
+        <div class="chip">Urdu</div>
+        <div class="chip">English (Intermediate)</div>
+        <div style="margin-top:8px;">
+          <div class="label">Interests</div>
+          <div style="color:var(--muted); font-size:14px;">Machine Learning, Data Analysis, Web Development</div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main" aria-label="main content">
+      <section class="section about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <div class="summary">
+I’m Muhammad Usman. I’ve completed my BSCS at the University of South Asia. I’m passionate about Machine Learning and Data Analysis, and I enjoy working on projects and building data-driven solutions.
+        </div>
+      </section>
+
+      <section class="section experience" aria-labelledby="exp-heading">
+        <h2 id="exp-heading">Experience</h2>
+
+        <div class="job">
+          <div class="meta">
+            <div class="company">2 Months Internship — WordPress at Tricasol Software House</div>
+            <div class="period">Duration: 2 months</div>
+          </div>
+          <div style="color:var(--muted); margin-top:6px;">
+            Gained hands-on experience in WordPress development and practical workflows at a software house.
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="meta">
+            <div class="company">Projects on GitHub</div>
+            <div class="period">Ongoing (See GitHub)</div>
+          </div>
+          <ul style="color:var(--muted);">
+            <li>Mobile Sales Data — Data cleaning, preprocessing (NumPy & Pandas).</li>
+            <li>Laptop Sales — Analysis & visuals using Power BI.</li>
+            <li>Pizza Sales — SQL analysis with MySQL queries.</li>
+            <li>Flipkart web scraping project — data collection via web scraping tools.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section projects" aria-labelledby="proj-heading">
+        <h2 id="proj-heading">Selected Projects</h2>
+        <div style="color:var(--muted);">
+          <strong>Mobile Sales Data</strong> — cleaned and preprocessed Kaggle dataset using NumPy & Pandas; prepared for analysis and visualization.<br><br>
+          <strong>Laptop Sales (Power BI)</strong> — transformed raw data, built visuals and dashboards to extract business insights.<br><br>
+          <strong>Pizza Sales (SQL)</strong> — data import, cleaning and analysis via SQL queries in MySQL Workbench.
+        </div>
+      </section>
+
+      <section class="section education" aria-labelledby="edu-heading">
+        <h2 id="edu-heading">Education</h2>
+        <div style="color:var(--muted);">
+          <div class="meta" style="display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div class="company">University of South Asia</div>
+              <div style="font-size:13px;color:var(--muted);">Bachelor of Computer Science (2021 – 2025)</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div style="font-style:italic;">Muhammad Usman</div>
+      </footer>
+    </main>
+  </article>
+</body>
+</html>
